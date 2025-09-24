@@ -1,0 +1,366 @@
+/* ===== Reset & Global ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  color: #212529;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* ===== Sidebar ===== */
+/* ===== Sidebar (cố định bên trái) ===== */
+.admin-sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #0f1722; /* dark navy */
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 15px;
+  z-index: 100; /* luôn nổi trên */
+}
+
+.admin-sidebar h4 {
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 18px;
+  color: #fff;
+}
+
+.admin-sidebar .nav-link {
+  display: block;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.85);
+  transition: 0.3s;
+}
+
+.admin-sidebar .nav-link.active,
+.admin-sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+/* ===== Header ===== */
+.admin-header {
+  margin-left: 240px;   /* CHỪA CHỖ cho sidebar */
+  background: #198754;
+  color: #fff;
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+/* ===== Content ===== */
+.admin-content {
+  margin-left: 240px;   /* CHỪA CHỖ cho sidebar */
+  padding: 25px;
+  background: #f5f6fa;
+  min-height: calc(100vh - 60px);
+}
+
+/* ===== Card chung ===== */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h2 {
+  font-weight: bold;
+  color: #0b5e3a;
+  margin-bottom: 15px;
+}
+
+/* ===== Table ===== */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead.table-dark {
+  background: #0b5e3a; /* xanh lá đậm */
+  color: #fff;
+}
+
+.table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.table img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid #dee2e6;
+  transition: 0.3s;
+}
+
+.table img:hover {
+  transform: scale(1.08);
+  border-color: #198754;
+}
+
+/* ===== Buttons ===== */
+.btn-custom {
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.btn-custom:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* ===== Product Card (grid cho products.php) ===== */
+.product-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.product-card .card-body {
+  padding: 15px;
+  text-align: center;
+}
+
+.product-card h5 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-card p {
+  color: #198754;
+  font-weight: bold;
+}
+/* admin.css */
+.admin-nav {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.admin-nav .nav-link {
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.admin-nav .nav-link:hover {
+  background: #d1e7dd;
+  color: #0f5132 !important;
+}
+
+
+/* --- Card tổng thể --- */
+.order-card {
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 25px;
+}
+
+/* --- Tiêu đề chính --- */
+.order-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* --- Box thông tin --- */
+.order-info h5 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #34495e;
+  border-left: 4px solid #0d6efd;
+  padding-left: 8px;
+}
+
+.order-info .list-group-item {
+  border: none;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  margin-bottom: 4px;
+  border-radius: 6px;
+}
+
+/* --- Bảng sản phẩm --- */
+.table-order th {
+  background: #0d6efd !important;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.table-order td {
+  vertical-align: middle;
+}
+
+.table-order img {
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.table-order img:hover {
+  transform: scale(1.1);
+}
+
+.table-order tfoot td {
+  background: #f8f9fa;
+  font-size: 1rem;
+  border-top: 2px solid #dee2e6;
+}
+
+/* --- Badge trạng thái --- */
+.status-badge {
+  display: inline-block;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+
+.status-badge.completed {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-badge.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* --- Nút quay lại --- */
+.back-btn {
+  border-radius: 8px;
+  padding: 8px 16px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+/* --- Bố cục tránh tràn vào navbar --- */
+.admin-content {
+  margin-top: 80px;   /* đẩy xuống dưới để không dính navbar */
+  padding: 20px;
+}
+
+/* Nếu có sidebar thì thêm khoảng cách bên trái */
+.with-sidebar .admin-content {
+  margin-left: 220px; /* tương ứng với width sidebar */
+}
+/* --- Card chỉnh sửa sản phẩm --- */
+.product-edit-card {
+  border-radius: 12px;
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* --- Tiêu đề --- */
+.product-edit-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #2c3e50;
+  border-left: 5px solid #0d6efd;
+  padding-left: 10px;
+}
+
+/* --- Input & select --- */
+.product-edit-card .form-control,
+.product-edit-card .form-select {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: border-color 0.2s;
+}
+
+.product-edit-card .form-control:focus,
+.product-edit-card .form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13,110,253,0.25);
+}
+
+/* --- Ảnh sản phẩm --- */
+.product-edit-img {
+  width: 120px;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  transition: transform 0.2s;
+}
+
+.product-edit-img:hover {
+  transform: scale(1.1);
+}
+
+/* --- Nút --- */
+.btn-success {
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+
+.btn-secondary {
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+/* --- Nội dung chính tránh đè navbar --- */
+.admin-content {
+  margin-left: 240px;  /* đúng bằng chiều rộng navbar */
+  padding: 20px;
+}
+.product-edit-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
